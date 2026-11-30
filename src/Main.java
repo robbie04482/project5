@@ -31,7 +31,7 @@ public class Main {
         m4.setDuration(10);
         System.out.println(cinema.getMovies()[3]);
 //because the cinemas memory of the movies is the same of the movies
-// it was built like this for logic if a movie times changes it will also change in the cinema
+//  it was built like this for logic if a movie times changes it will also change in the cinema
 
 
 

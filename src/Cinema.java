@@ -17,12 +17,13 @@ public class Cinema {
             return false;
         }
         if(count==movies.length){
-            System.out.println("not enough space");
-
-            return false;
+            Movie[]temp = new Movie[movies.length*2];
+            for(int i=0;i<movies.length;i++){
+                temp[i]=movies[i];
+            }
+            movies = temp;
         }
-        movies[count]= movie;
-        count++;
+        movies[count++]= movie;
         return true;
     }
     public Movie findMovie(String title) {
